@@ -1,1 +1,1 @@
-# brew2
+Brew Lab 2.0 MVP — coffee profile, analysis, xBloom/V60 recipe engine and local brew history.
